@@ -1,10 +1,3 @@
-## Team Members
-- Haoyang Xie (ScrumMaster)
-- Bochun Yuan (Front End Engineer)
-- Changwei Li (Back End Engineer)
-- Xin Min (Test Engineer)
-- Qianyi Liu (Document Engineer)
-
 ## Sprint 1 Meetings
 
 ### Sprint 1 Planning Meeting
