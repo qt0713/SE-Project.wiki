@@ -37,7 +37,7 @@
 ---
 
 ## Sprint 2 Status Meeting 1  
-**Date:** March 24, 2025  
+**Date:** March 21, 2025  
 **Location:** Online Meeting  
 **Duration:** 45 minutes  
 
@@ -66,9 +66,9 @@
 ---
 
 ## Sprint 2 Status Meeting 2  
-**Date:** March 31, 2025  
+**Date:** March 25, 2025  
 **Location:** Online Meeting  
-**Duration:** 45 minutes  
+**Duration:** 30 minutes  
 
 **Attendance:**
 
@@ -95,7 +95,7 @@
 ---
 
 ## Sprint 2 Review Meeting  
-**Date:** April 7, 2025  
+**Date:** March 29, 2025  
 **Location:** Online Meeting  
 **Duration:** 1 hour  
 
@@ -138,6 +138,6 @@ All team members maintained perfect attendance for all scheduled meetings throug
 | Meeting             | Date           | Full Attendance |
 |---------------------|----------------|------------------|
 | Sprint 2 Planning   | March 17, 2025 | Yes ✓            |
-| Status Meeting 1    | March 24, 2025 | Yes ✓            |
-| Status Meeting 2    | March 31, 2025 | Yes ✓            |
-| Sprint 2 Review     | April 7, 2025  | Yes ✓            |
+| Status Meeting 1    | March 21, 2025 | Yes ✓            |
+| Status Meeting 2    | March 25, 2025 | Yes ✓            |
+| Sprint 2 Review     | March 29, 2025  | Yes ✓            |
