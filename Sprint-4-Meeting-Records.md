@@ -1,5 +1,3 @@
-# Sprint 4 Meetings
-
 ## Sprint 4 Planning Meeting
 **Date:** March 17, 2025  
 **Location:** Online Meeting  
