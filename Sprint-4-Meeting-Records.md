@@ -127,11 +127,6 @@
 * Optimizing battery status reporting frequency
 * Managing rental state transitions under varied network conditions
 
-**Next Steps:**
-
-* Start Sprint 3 focusing on user feedback mechanisms
-* Enhance operational charts and analytics
-* Improve location tracking precision
 
 ---
 
