@@ -1,7 +1,7 @@
 ## Sprint 4 Planning Meeting
-**Date:** March 17, 2025  
+**Date:** April 23, 2025  
 **Location:** Online Meeting  
-**Duration:** 1 hour  
+**Duration:** 55 minutes  
 
 **Attendance:**
 
@@ -34,10 +34,10 @@
 
 ---
 
-## Sprint 2 Status Meeting 1  
-**Date:** March 21, 2025  
+## Sprint 4 Status Meeting 1  
+**Date:** April 27, 2025  
 **Location:** Online Meeting  
-**Duration:** 45 minutes  
+**Duration:** 60 minutes  
 
 **Attendance:**
 
@@ -63,10 +63,10 @@
 
 ---
 
-## Sprint 2 Status Meeting 2  
-**Date:** March 25, 2025  
+## Sprint 4 Status Meeting 2  
+**Date:** May 2, 2025  
 **Location:** Online Meeting  
-**Duration:** 30 minutes  
+**Duration:** 40 minutes  
 
 **Attendance:**
 
@@ -107,7 +107,7 @@
 | Xin Min         | Present ✓  |
 | Qianyi Liu      | Present ✓  |
 
-**Sprint 2 Achievements:**
+**Sprint 4 Achievements:**
 
 - Completed full rental workflow with real-time updates  
 - Integrated backend rental API and map display logic  
@@ -123,7 +123,7 @@
 
 **Next Steps:**
 
-- Start Sprint 3 focusing on real-time notifications  
+- Start Sprint 5 focusing on real-time notifications  
 - Implement usage analytics and feedback tracking  
 - Improve performance and load testing
 
@@ -131,11 +131,11 @@
 
 ## Attendance Summary
 
-All team members maintained perfect attendance for all scheduled meetings throughout Sprint 2.
+All team members maintained perfect attendance for all scheduled meetings throughout Sprint 4.
 
 | Meeting             | Date           | Full Attendance |
 |---------------------|----------------|------------------|
-| Sprint 2 Planning   | March 17, 2025 | Yes ✓            |
+| Sprint 4 Planning   | March 17, 2025 | Yes ✓            |
 | Status Meeting 1    | March 21, 2025 | Yes ✓            |
 | Status Meeting 2    | March 25, 2025 | Yes ✓            |
-| Sprint 2 Review     | March 29, 2025 | Yes ✓            |
+| Sprint 4 Review     | March 29, 2025 | Yes ✓            |
