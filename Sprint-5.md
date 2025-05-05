@@ -12,7 +12,7 @@ User side process
 -After successful payment, users can check the rental status on the "Current Rental" page;   
 -Support renewal and cancellation operations, and can query past orders in the "History".
 Help and Security Policy
--Set up a prominent "Help" entrance on the homepage, which includes a user guide, privacy policy, and security notice to ensure that users can access necessary information at any time. citeturn0file0  
+-Set up a prominent "Help" entrance on the homepage, which includes a user guide, privacy policy, and security notice to ensure that users can access necessary information at any time. 
 Management function
 -The backend management page clearly displays the real-time status of all scooters, including various operational indicators such as rental, idle, low battery, etc;   
 -Integrate visual chart components to assist the operations team in analyzing rental heat, electricity distribution, and other data to support decision optimization.
